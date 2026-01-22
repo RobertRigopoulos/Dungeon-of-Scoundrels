@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://ckj4rccb85h2i"]
+
+[ext_resource type="Texture2D" uid="uid://dalyosyuml2bf" path="res://assets/cards/card_back.png" id="1_d81rb"]
+[ext_resource type="Script" uid="uid://2r3hyej1ejuc" path="res://scripts/card.gd" id="2_6u4wf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6u4wf"]
+size = Vector2(40, 58)
+
+[node name="Card" type="Area2D"]
+script = ExtResource("2_6u4wf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_6u4wf")
+
+[node name="CardSprite" type="Sprite2D" parent="."]
+texture = ExtResource("1_d81rb")

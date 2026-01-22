@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dhwnsfu06no2t"]
+
+[ext_resource type="Script" uid="uid://c7jhfkk03ho2m" path="res://scenes/coin.gd" id="1_rwqht"]
+
+[node name="coin" type="Node2D"]
+script = ExtResource("1_rwqht")

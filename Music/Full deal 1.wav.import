@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://ctbd8eawfuoql"
+path="res://.godot/imported/Full deal 1.wav-575fcdadcfd34ceb38f44f6cbba17af5.sample"
+
+[deps]
+
+source_file="res://Music/Full deal 1.wav"
+dest_files=["res://.godot/imported/Full deal 1.wav-575fcdadcfd34ceb38f44f6cbba17af5.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

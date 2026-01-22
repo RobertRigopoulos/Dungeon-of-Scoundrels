@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bavb3r3kqjh45"
+path="res://.godot/imported/0Card Playing F2-1_6.wav-334cdb21ea7dfe545d02a8602d8811ef.sample"
+
+[deps]
+
+source_file="res://Music/0Card Playing F2-1_6.wav"
+dest_files=["res://.godot/imported/0Card Playing F2-1_6.wav-334cdb21ea7dfe545d02a8602d8811ef.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

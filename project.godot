@@ -1,0 +1,41 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Scoundrel"
+run/main_scene="uid://bb8p1qudkd3gg"
+config/features=PackedStringArray("4.4", "GL Compatibility")
+config/icon="res://icon.svg"
+boot_splash/minimum_display_time=100
+
+[audio]
+
+general/default_playback_type.web=0
+
+[autoload]
+
+GameData="*res://scripts/game_data.gd"
+TransitionManager="*res://scripts/transition_manager.gd"
+MusicManager="*res://scripts/music_manager.gd"
+SoundManager="*res://scripts/sound_manager.gd"
+SettingsManager="*res://scripts/settings_manager.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="viewport"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

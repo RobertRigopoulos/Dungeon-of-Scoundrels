@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dsvowbhu4ko7l"
+path="res://.godot/imported/7 Card Playing FX2_6.wav-d2fbb1cfdc9c731f7263ccd43027d840.sample"
+
+[deps]
+
+source_file="res://Music/7 Card Playing FX2_6.wav"
+dest_files=["res://.godot/imported/7 Card Playing FX2_6.wav-d2fbb1cfdc9c731f7263ccd43027d840.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

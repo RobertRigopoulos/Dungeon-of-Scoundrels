@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://tm6d64gln8da"
+path="res://.godot/imported/Card Deal 2.wav-c07e6460c62b4d3b88716a242e7c5ca7.sample"
+
+[deps]
+
+source_file="res://Music/Card Deal 2.wav"
+dest_files=["res://.godot/imported/Card Deal 2.wav-c07e6460c62b4d3b88716a242e7c5ca7.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

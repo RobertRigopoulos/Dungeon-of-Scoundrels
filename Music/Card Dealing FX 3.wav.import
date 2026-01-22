@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cq6rc8l54l1hg"
+path="res://.godot/imported/Card Dealing FX 3.wav-15aad1ed11895ddeab3eec54bc207336.sample"
+
+[deps]
+
+source_file="res://Music/Card Dealing FX 3.wav"
+dest_files=["res://.godot/imported/Card Dealing FX 3.wav-15aad1ed11895ddeab3eec54bc207336.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

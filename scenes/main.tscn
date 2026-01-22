@@ -1,0 +1,167 @@
+[gd_scene load_steps=8 format=3 uid="uid://yyb4rixhk4jd"]
+
+[ext_resource type="Script" uid="uid://b052o8vkvbo3k" path="res://scripts/main.gd" id="1_o5qli"]
+[ext_resource type="Texture2D" uid="uid://mjs1pehjcwxy" path="res://assets/Hand/gauntlet_open.png" id="2_sugp2"]
+[ext_resource type="Texture2D" uid="uid://c3f7in7ixust" path="res://assets/Weapon/tool_sword_b.png" id="3_jyhfs"]
+[ext_resource type="FontFile" uid="uid://b3mt8t0jbstxi" path="res://fonts/Px437_IBM_BIOS.ttf" id="5_tbgi4"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jyhfs"]
+bg_color = Color(0, 0, 0.380392, 0)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o5qli"]
+size = Vector2(15, 15)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0wfyh"]
+size = Vector2(15, 15)
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_o5qli")
+
+[node name="UI" type="CanvasLayer" parent="."]
+follow_viewport_enabled = true
+
+[node name="NewRoomButton" type="Button" parent="UI"]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -609.0
+offset_top = 425.0
+offset_right = -441.0
+offset_bottom = 456.0
+grow_horizontal = 2
+theme_override_colors/font_hover_color = Color(1, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(4.9334e-07, 0, 0.300713, 1)
+theme_override_fonts/font = ExtResource("5_tbgi4")
+theme_override_font_sizes/font_size = 20
+text = "New Room"
+
+[node name="DialogueScroll" type="ScrollContainer" parent="UI"]
+offset_left = 50.0
+offset_top = 100.0
+offset_right = 440.0
+offset_bottom = 164.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_jyhfs")
+
+[node name="MarginContainer" type="MarginContainer" parent="UI/DialogueScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="DialogueLabel" type="RichTextLabel" parent="UI/DialogueScroll/MarginContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_colors/default_color = Color(1, 1, 1, 1)
+theme_override_fonts/normal_font = ExtResource("5_tbgi4")
+theme_override_fonts/mono_font = ExtResource("5_tbgi4")
+theme_override_fonts/italics_font = ExtResource("5_tbgi4")
+theme_override_fonts/bold_italics_font = ExtResource("5_tbgi4")
+theme_override_fonts/bold_font = ExtResource("5_tbgi4")
+theme_override_font_sizes/normal_font_size = 10
+bbcode_enabled = true
+fit_content = true
+scroll_following = true
+
+[node name="HandSlot" type="Area2D" parent="."]
+input_pickable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HandSlot"]
+shape = SubResource("RectangleShape2D_o5qli")
+
+[node name="Sprite2D" type="Sprite2D" parent="HandSlot"]
+texture = ExtResource("2_sugp2")
+
+[node name="WeaponSlot" type="Area2D" parent="."]
+input_pickable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WeaponSlot"]
+shape = SubResource("RectangleShape2D_0wfyh")
+
+[node name="Sprite2D" type="Sprite2D" parent="WeaponSlot"]
+texture = ExtResource("3_jyhfs")
+
+[node name="DeckSprite" type="Sprite2D" parent="."]
+
+[node name="HealthIcon" type="Sprite2D" parent="."]
+
+[node name="WeaponLabel" type="Label" parent="."]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 639.5
+offset_top = 692.0
+offset_right = 640.5
+offset_bottom = 720.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("5_tbgi4")
+theme_override_font_sizes/font_size = 15
+
+[node name="DiscardLabel" type="Label" parent="."]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 639.5
+offset_top = 692.0
+offset_right = 640.5
+offset_bottom = 720.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("5_tbgi4")
+theme_override_font_sizes/font_size = 10
+
+[node name="MessageLabel" type="Label" parent="."]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -0.5
+offset_right = 0.5
+offset_bottom = 34.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("5_tbgi4")
+theme_override_font_sizes/font_size = 18
+
+[node name="HealthLabel" type="Label" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1.0
+offset_bottom = 39.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("5_tbgi4")
+theme_override_font_sizes/font_size = 20
+
+[node name="HandLabel" type="Label" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1.0
+offset_bottom = 39.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+theme_override_fonts/font = ExtResource("5_tbgi4")
+theme_override_font_sizes/font_size = 15
+
+[node name="DeckCountLabel" type="Label" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1.0
+offset_bottom = 39.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("5_tbgi4")
+theme_override_font_sizes/font_size = 20

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://7fqvy4xyvivr"
+path="res://.godot/imported/ES_Future Memories - Benjamin Kling.mp3-a52e0b0377f2ca9f36f7c44a31abeb4f.mp3str"
+
+[deps]
+
+source_file="res://Music/ES_Future Memories - Benjamin Kling.mp3"
+dest_files=["res://.godot/imported/ES_Future Memories - Benjamin Kling.mp3-a52e0b0377f2ca9f36f7c44a31abeb4f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
